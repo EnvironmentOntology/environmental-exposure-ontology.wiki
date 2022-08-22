@@ -4,6 +4,8 @@ An example query assessing any exposure to a stimulus that is primarily composed
 
 ![Screen Shot 2022-08-19 at 5 18 12 PM](https://user-images.githubusercontent.com/49169837/185714352-59766200-f151-4d0c-9797-ab54b30c3717.png)
 
+https://api.triplydb.com/s/qJNFSh8zj
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
